@@ -30,7 +30,7 @@
 
 ## Team & Contributors
 
-TenderBee was developed by **Mery Bytes** in 24 hours for the **IIITD Hackathon**.
+TenderBee was developed by **Meru Bytes** in 24 hours for the **IIITD Hackathon**.
 
 - ChandanMandal20052023 -Team Leader
 - arjunb1204

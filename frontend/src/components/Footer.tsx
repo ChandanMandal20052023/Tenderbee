@@ -66,7 +66,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-8 border-b border-purple-900/60 pb-8 text-center">
-          <p className="text-sm font-semibold text-white">Built by Mery Bytes</p>
+          <p className="text-sm font-semibold text-white">Built by Meru Bytes</p>
           <p className="mt-1 text-xs text-purple-200/70">Developed in 24 hours for the IIITD Hackathon</p>
         </div>
 
